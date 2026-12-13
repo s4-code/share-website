@@ -38,7 +38,7 @@ cloudflared --version
 Clone the repository:
 
 ```bash
-git clone https://github.com/USERNAME/share-website.git
+git clone https://github.com/s4-code/share-website.git
 ```
 
 Navigate to the project directory:
